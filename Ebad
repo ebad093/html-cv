@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CV - Muhammad Ebad</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #fbffee;
+            margin: 0;
+            padding: 0;
+        }
+
+        .cv-container {
+            width: 80%;
+            background: white;
+            margin: 20px inherit;
+            padding: 20px 40px;
+            border: 3px solid #4a90e2;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            text-align: center;
+            background: yellowgreen;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #4a90e2;
+        }
+
+        .header img {
+            border-radius: 50%;
+            border: 3px solid #4a90e2;
+            margin-top: 10px;
+        }
+
+        h1, h2 {
+            color: #003366;
+        }
+
+        hr {
+            border: 1px solid #4a90e2;
+        }
+
+        .section {
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 2px solid #4a90e2;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: #d9eaff;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="cv-container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>MUHAMMAD EBAD</h1>
+
+        <img src="H:\camera\.trashed-1757567027-IMG_20250812_100259_760.jpg" alt="My Photo" width="150" height="150">
+
+        <p>Email: <b>muhammadebad094@gmail.com</b> | Phone: <b>0318-3395463</b></p>
+        <p>Address: Kamra, Attock, Pakistan</p>
+    </div>
+
+    <hr>
+
+    <!-- OBJECTIVE -->
+    <div class="section">
+        <h2><b><u><li>Objective</b></u></h2>
+</li>
+        <p>To obtain a position where I can use my skills and grow professionally.</p>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+        <h2><b><u><li>Education</b></u></h2>
+</li>
+
+        <table>
+            <tr>
+                <th>Degree</th>
+                <th>Institute</th>
+                <th>Year</th>
+                <th>Grade / CGPA</th>
+            </tr>
+
+            <tr>
+                <td>Matric</td>
+                <td>Fazaia Inter College Minhas Kamra</td>
+                <td>2021–2023</td>
+                <td>A+</td>
+            </tr>
+
+            <tr>
+                <td>Intermediate</td>
+                <td>Fazaia Inter College Minhas Kamra</td>
+                <td>2023–2025</td>
+                <td>A+</td>
+            </tr>
+
+            <tr>
+                <td>BSCS (In Progress)</td>
+                <td>Air University Kamra</td>
+                <td>2025–Present</td>
+                <td>—</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+        <h2><b><u><li>Skills</b></u></h2>
+</li>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>C++ Programming</li>
+            <li>Communication Skills</li>
+            <li>Problem Solving</li>
+        </ul>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="section">
+        <h2><b><u><li>Experience</u></b></h2>
+</li>
+        <ul>
+            <li>Fresh Student (No professional experience yet)</li>
+        </ul>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+        <h2><b><u><li>Projects</u></b></h2>
+</li>
+        <ul>
+            <li>Hotel Management System (C++)</li>
+            <li>ATM Machine Project (C++)</li>
+        </ul>
+    </div>
+
+    <!-- PERSONAL INFO -->
+    <div class="section">
+        <h2><b><u><li>Personal Information</b></u></h2>
+</li>
+        <ul>
+            <li>Father Name: Muhammad Abid</li>
+            <li>Date of Birth: 25 June 2006</li>
+            <li>Nationality: Pakistani</li>
+            <li>Religion: Islam</li>
+            <li>Marital Status: Single</li>
+        </ul>
+    </div>
+
+</div>
+    <!-- GITHUB PROFILE -->
+    <div class="section">
+        <h2><b><u><li>GitHub</li></u></b></h2>
+        <p>
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" 
+                 alt="GitHub Logo" width="25" height="25" 
+                 style="vertical-align: middle; margin-right: 8px;">
+            <a href="https://github.com/YourUsername" target="_blank">
+                github.com/YourUsername
+            </a>
+        </p>
+    </div>
+
+</div>
+
+
+
+</body>
+</html>
